@@ -1,11 +1,19 @@
-import React from 'react'
+import Button from "../Button/Button";
 
 const Navbar = () => {
-    return (
-        <div>
-            <h1 className='font-[Font1]'>heyyyyy</h1>
-        </div>
-    )
-}
+    const buttons = [
+        { id: "1", name: "Menu"},
+        { id: "2", name: "Aarjaw Adhikari" },
+        { id: "3", name: "Project" },
+    ];
 
-export default Navbar
+    return (
+        <div className="h-[5vh] w-full flex justify-between items-center">
+            {buttons.map((btn) => (
+                <Button key={btn.id} {...btn} />
+            ))}
+        </div>
+    );
+};
+
+export default Navbar;
